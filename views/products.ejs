@@ -1,0 +1,32 @@
+<%- include('partials/head') %>
+<%- include('partials/navbar') %>
+<main class="container mt-5">
+  <h2 class="mb-4">รายชื่อสินค้าในระบบ</h2>
+  <table class="table table-bordered table-striped">
+    <thead class="table-dark">
+
+      <tr>
+        <th>ID</th>
+        <th>ชื่อสินค้า</th>
+        <th>หมวดหมู่</th>
+        <th>ราคา (บาท)</th>
+        <th>สินค้าคงเหลือ</th>
+        <th>วันที่หมดอายุ</th>
+    </tr>
+    </thead>
+    <tbody>
+      <% products_data.forEach(function(products) { %>
+      <tr>
+        <td><%= products.id %></td>
+        <td><%= products.product_name %></td>
+        <td><%= products.product_categories %></td>
+        <td><%= products.product_price %></td>
+        <td><%= products.product_stock %></td>
+        <td><%= new Date(products.product_expiration_data).toLocaleString('th-TH') %></td>
+      
+    </tr>
+      <% }); %>
+    </tbody>
+  </table>
+</main>
+<%- include('partials/footer') %>

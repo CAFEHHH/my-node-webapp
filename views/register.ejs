@@ -1,0 +1,48 @@
+<%- include('partials/head') %>
+    <%- include('partials/navbar') %>
+
+        <!-- เพิ่ม mb-5 และสไตล์ min-height เพื่อดันฟุตเตอร์ให้ลงไปอยู่ด้านล่างสุดของจอเสมอ -->
+        <main class="container mt-5 mb-5" style="min-height: 70vh;">
+            <section>
+                <div class="row justify-content-center">
+                    <div class="col-md-6">
+                        <h2 class="mb-4 fw-bold">สมัครสมาชิก</h2>
+                        <% if (typeof message !=='undefined' && message !==null) { %>
+                            <div class="alert alert-<%= messageType %> mb-4">
+                                <%= message %>
+                            </div>
+                            <% } %>
+
+                                <form action="/register" method="POST" class="card p-4 shadow-sm border-0">
+
+                                    <!-- ชื่อผู้ใช้งาน: ใส่ mb-3 ครอบเพื่อให้มีระยะห่าง และใช้ class="form-control" เติมความมนให้กล่องอินพุต -->
+                                    <div class="mb-3">
+                                        <label for="username" class="form-label">ชื่อผู้ใช้งาน</label>
+                                        <input type="text" name="username" class="form-control"
+                                            placeholder="กรุณากรอกชื่อของคุณให้ถูกต้อง">
+                                    </div>
+
+                                    <!-- อีเมล -->
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label">อีเมล</label>
+                                        <input type="email" name="email" class="form-control"
+                                            placeholder="กรุณาใส่อีเมลให้ถูกต้อง">
+                                    </div>
+
+                                    <!-- รหัสผ่าน -->
+                                    <div class="mb-4">
+                                        <label for="password" class="form-label">รหัสผ่าน</label>
+                                        <input type="password" name="password" class="form-control"
+                                            placeholder="กรุณาใส่รหัสผ่านมากกว่า 6 ตัวอักษร">
+                                    </div>
+
+                                    <!-- ปุ่มลงทะเบียน: ใส่ w-100 เพื่อให้ปุ่มขยายพอดีฐานของการ์ดอย่างสวยงาม -->
+                                    <button type="submit" class="btn btn-primary w-100 py-2">ลงทะเบียน</button>
+                                </form>
+
+                    </div> <!-- ปิด col-md-6 -->
+                </div> <!-- ปิด row -->
+            </section>
+        </main> <!-- ปิด main -->
+
+        <%- include('partials/footer') %>

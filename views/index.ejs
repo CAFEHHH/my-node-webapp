@@ -1,0 +1,64 @@
+<%- include('partials/head') %>
+    <%- include('partials/navbar') %>
+
+        <main class="flex-fill">
+
+            <section class="container mt-5>
+
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <h1 class="display-4 fw-bold">
+                            ยินดีต้อนรับคุณ <%= username %>
+                        </h1>
+                        <p class="lead">
+                            นี่คือหน้าเว็บที่ประกอบขึ้นจาก Template Engine
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="container mt-5">
+                <h1 class="display-4 fw-bold">Shopee</h1>
+                <p class="lead">
+                    Shopee (ช้อปปี้) คือ แพลตฟอร์มอีคอมเมิร์ซ (E-commerce) 
+                    และศูนย์รวมตลาดออนไลน์ที่ใหญ่ที่สุดในเอเชียตะวันออกเฉียงใต้ เปิดตัวในปี 2015 
+                    โดยทำหน้าที่เป็นตัวกลางเชื่อมต่อระหว่าง "ผู้ซื้อ" และ "ผู้ขาย" 
+                    ให้ทำธุรกรรมกันได้อย่างสะดวก รวดเร็ว และปลอดภัย
+                </p>
+                <a href="https://shopee.co.th/?mmp_pid=an_15179310000&uls_trackid=563cbiav00m8&utm_campaign=id_13Uvwby4zcF&utm_medium=affiliates&utm_source=an_15179310000&utm_term=f71x348jm88o&utm_content=GadsOffConvCampA-Cj0KCQjw39zSBhDhARIsANammDtgRKr6QBM5iXBZGnLq0rlzCR-s1L0fPoaJPZhfckBNGADMwfBXEMoaAvuuEALw_wcB---&gad_source=1&gad_campaignid=23938867817&gbraid=0AAAABC6s2ySHQ0dWeFPZeijCkMGALVJgZ&gclid=Cj0KCQjw39zSBhDhARIsANammDtgRKr6QBM5iXBZGnLq0rlzCR-s1L0fPoaJPZhfckBNGADMwfBXEMoaAvuuEALw_wcB/" target="_blank" class="btn btn-primary mb-5">เริ่มต้นใช้งาน</a>
+            </section>
+
+            <hr>
+            <section class="container my-5">
+                <div class="row">
+                    <div class="col-md-6 mx-auto">
+                        <h3 class="text-center mb-4">ติดต่อเรา</h3>
+                        <form action="#" method="POST">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">ชื่อ</label>
+                                <input type="text" id="name" class="form-control" placeholder="กรุณากรอกชื่อของคุณ"
+                                    required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="email" class="form-label">อีเมล</label>
+                                <input type="email" id="email" class="form-control" placeholder="example@email.com"
+                                    required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="message" class="form-label">ข้อความ</label>
+                                <textarea id="message" class="form-control" rows="4"
+                                    placeholder="พิมพ์ข้อความของคุณที่นี่..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-success w-100">ส่งข้อความ</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+
+        <%- include('partials/footer') %>
